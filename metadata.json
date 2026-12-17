@@ -1,0 +1,6 @@
+{
+  "name": "Mpos",
+  "description": "Mpos 智慧门店收银与商户运营终端登录系统",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
